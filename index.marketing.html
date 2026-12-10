@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Fix Bench: tools, repairs and gear that works</title>
+<meta name="claude:search" content="A starter affiliate-style website called The Fix Bench about hands-on tools, DIY repairs, builds and trending gear. It has a hero, topic sections, how products are chosen, an about section, a privacy note and an affiliate disclosure. Styled like a workshop bench with steel blue and safety orange. Similar to a DIY blog or product review site.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{--bg:#EDF0F1;--surface:#FFFFFF;--ink:#1B2A33;--muted:#4D606B;--steel:#2F5D73;--accent:#C2410C;--line:#C9D2D6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121C22;--surface:#1A2830;--ink:#E8EEF0;--muted:#A3B4BC;--steel:#7FB2C9;--accent:#FB923C;--line:#2E4350}}
+:root[data-theme="dark"]{--bg:#121C22;--surface:#1A2830;--ink:#E8EEF0;--muted:#A3B4BC;--steel:#7FB2C9;--accent:#FB923C;--line:#2E4350}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0 0 .5em;letter-spacing:.01em}
+a{color:var(--steel)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{border-bottom:4px solid var(--accent);background:var(--surface)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{font:700 26px "Barlow Condensed",sans-serif;color:var(--ink);text-decoration:none}
+nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--accent)}
+.hero{padding:72px 0 56px}
+.hero h1{font-size:clamp(46px,9vw,92px);font-weight:700;max-width:12ch}
+.hero p{font-size:20px;max-width:52ch;color:var(--muted)}
+.btn{display:inline-block;margin-top:12px;padding:12px 22px;background:var(--accent);color:#fff;font-weight:600;text-decoration:none;border-radius:3px}
+:root[data-theme="dark"] .btn{color:#1B1208}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#1B1208}}
+section{padding:44px 0;border-top:1px solid var(--line)}
+section h2{font-size:38px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--steel);padding:20px}
+.card h3{font-size:26px}
+.card p{margin:0;color:var(--muted)}
+.soon{border-left-color:var(--accent)}
+.article{max-width:720px}.article h3{font-size:26px;margin-top:1.4em}.article p{max-width:64ch}
+.soon span{display:inline-block;margin-top:10px;font-weight:600;color:var(--accent)}
+ul.rules{padding-left:20px;max-width:62ch}
+ul.rules li{margin-bottom:8px}
+.notice{background:var(--surface);border:1px solid var(--line);padding:18px 20px;max-width:68ch}
+footer{padding:30px 0 40px;border-top:4px solid var(--steel);color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top">The Fix Bench</a>
+  <nav aria-label="Main"><a href="#topics">Topics</a><a href="#picks">How I pick</a><a href="#about">About</a><a href="#disclosure">Disclosure</a></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <h1>Gear that earns its spot on the bench.</h1>
+  <p>Honest write-ups on tools, repairs, builds and the gadgets everyone’s talking about, from someone who likes to take things apart and put them back together.</p>
+  <a class="btn" href="#topics">See what I cover</a>
+</div>
+
+<section id="topics"><div class="wrap">
+  <h2>What I cover</h2>
+  <div class="grid">
+    <div class="card"><h3>Tools and gear</h3><p>Hand tools, power tools and workshop basics. What’s worth buying and what to skip.</p></div>
+    <div class="card"><h3>Repairs and builds</h3><p>Step-by-step fixes and projects, with the parts and tools I actually used.</p></div>
+    <div class="card"><h3>Trending products</h3><p>New gadgets and viral finds, checked against how they hold up in real use.</p></div>
+  </div>
+</div></section>
+
+<section id="guides"><div class="wrap">
+  <h2>Guides in progress</h2>
+  <div class="grid">
+    <div class="card"><h3>Starter toolkit</h3><p>The first tools worth owning for home repairs.</p><p style="margin-top:10px"><a href="#starter-toolkit">Read the guide</a></p></div>
+    <div class="card"><h3>Fix it or replace it?</h3><p>How to decide before you buy a new one.</p><p style="margin-top:10px"><a href="#fix-or-replace">Read the guide</a></p></div>
+    <div class="card"><h3>This month’s trends</h3><p>What’s popular right now and whether it’s worth it.</p><p style="margin-top:10px"><a href="#trends">Read the guide</a></p></div>
+    <div class="card"><h3>Drill bits and driver bits</h3><p>Which bit to use for wood, metal, drywall and masonry.</p><p style="margin-top:10px"><a href="#bits">Read the guide</a></p></div>
+  </div>
+</div></section>
+
+<section id="starter-toolkit"><div class="wrap article">
+  <h2>The starter toolkit: what to buy first for home repairs</h2>
+  <p>You don’t need a garage full of tools to fix most things around the house. A small set covers hanging shelves, tightening loose hinges, assembling furniture, and basic repairs. Here is what I’d buy first, in the order I’d buy it, and where it’s worth spending more.</p>
+
+  <h3>1. Tape measure</h3>
+  <p>A 25-foot tape with a wide blade. A wide blade stays rigid when you extend it, so you can measure across a gap by yourself. Look for a clear, easy-to-read scale and a locking button.</p>
+
+  <h3>2. Screwdrivers or a multi-bit driver</h3>
+  <p>You need Phillips and flathead in a few sizes. A multi-bit driver with a good case is the cheapest way to cover everything, including Torx and hex bits that furniture and electronics use. Bits that fit snugly won’t strip screw heads.</p>
+
+  <h3>3. Cordless drill/driver</h3>
+  <p>The one tool I’d spend real money on. Choose a compact model with a clutch (so you don’t overdrive screws) and two batteries so one is always charged. Battery brands are not interchangeable, so pick one brand and stay with it if you plan to add tools later.</p>
+
+  <h3>4. Pliers and an adjustable wrench</h3>
+  <p>Get needle-nose pliers for tight spots, slip-joint or locking pliers for gripping, and an adjustable wrench for nuts and plumbing fittings. These last decades, so buy decent ones once.</p>
+
+  <h3>5. Hammer</h3>
+  <p>A 16-ounce claw hammer handles nails and pulling them back out. A comfortable grip matters more than any feature.</p>
+
+  <h3>6. Utility knife</h3>
+  <p>For opening boxes, cutting drywall paper, caulk, and trimming. Pick one with a retractable blade and spare blades. Sharp blades are safer than dull ones.</p>
+
+  <h3>7. Level</h3>
+  <p>A 9-inch torpedo level is enough to hang shelves and pictures straight. Check that the bubble is easy to read.</p>
+
+  <h3>8. Safety glasses and work gloves</h3>
+  <p>The cheapest items here and the ones people skip. Wear glasses whenever you drill, cut, or hammer.</p>
+
+  <h3>Where to spend and where to save</h3>
+  <ul class="rules">
+    <li><strong>Spend more:</strong> the drill, a quality tape measure, and pliers or wrenches you’ll use for years.</li>
+    <li><strong>Save:</strong> the hammer, utility knife, level, and basic screwdriver sets, where mid-priced options work fine.</li>
+    <li><strong>Skip at first:</strong> big tool sets with 200+ pieces. Most of the pieces never get used, and the quality of each is lower.</li>
+  </ul>
+
+  <h3>Add these next</h3>
+  <p>A stud finder, a set of hex keys, a small flashlight or headlamp, a putty knife, and a set of drill and driver bits. Buy them when a project calls for them.</p>
+
+  <p class="notice"><strong>Note:</strong> This guide describes what to look for in each tool, not specific models. As I test products, I’ll add my picks here, and any links to them will be affiliate links as described in the disclosure below.</p>
+</div></section>
+
+<section id="fix-or-replace"><div class="wrap article">
+  <h2>Fix it or replace it? How to decide before you spend</h2>
+  <p>When something breaks, the easy move is to buy a new one. Sometimes that’s right. Often a cheap repair gets you years more use. These five questions help me decide.</p>
+
+  <h3>1. What does the repair cost compared with a new one?</h3>
+  <p>A common rule of thumb: if the repair costs more than about half the price of a comparable new item, lean toward replacing it. Count the part, any tools you’d need to buy, and your time. If a $15 part fixes a $300 item, fix it.</p>
+
+  <h3>2. How old is it?</h3>
+  <p>A repair on something near the end of its typical life is a gamble, because another part may fail soon after. A repair on something fairly new is usually worth it. Lifespans vary a lot by product and brand, so check the manufacturer’s guidance for yours.</p>
+
+  <h3>3. Is it safe to repair?</h3>
+  <p>Unplug anything electrical before opening it, and be aware that some devices store a charge even when unplugged. Leave gas appliances, electrical panels, and major plumbing to a licensed professional. If you’re unsure whether a repair is safe, it’s not a DIY job.</p>
+
+  <h3>4. Can you get the parts and instructions?</h3>
+  <p>Search the model number plus the symptom. If you find the part for a reasonable price and a clear guide or video, the repair is realistic. If the part is discontinued or the product is sealed shut, replacing may be the only practical option.</p>
+
+  <h3>5. Has it failed before?</h3>
+  <p>One failure is bad luck. Repeated failures usually mean something deeper is wrong, and a second or third repair rarely pays off. Replace it, and look for a model with a better reliability record.</p>
+
+  <h3>Quick examples</h3>
+  <ul class="rules">
+    <li><strong>Loose or wobbly furniture:</strong> fix it. Tighten the hardware, and add wood glue if a joint is loose.</li>
+    <li><strong>Dripping faucet:</strong> usually a cheap washer or cartridge. Fix it, as long as you can shut off the water first.</li>
+    <li><strong>Cordless tool with a dead battery:</strong> check the price of a replacement battery against a new tool. If the tool is otherwise good, replacing just the battery is often cheaper.</li>
+    <li><strong>Old appliance with a failing major part:</strong> get a repair quote, then apply the half-the-price rule and consider the age.</li>
+    <li><strong>Cracked phone or laptop screen:</strong> compare the repair cost with the value of the device. Newer devices are often worth fixing.</li>
+  </ul>
+
+  <h3>Before you decide</h3>
+  <p>Check the warranty first, since many repairs are free if the product is still covered. Ask whether a local repair shop gives free estimates. And if you replace something, recycle the old one properly instead of throwing it away.</p>
+
+  <p class="notice"><strong>Note:</strong> These are general guidelines, not advice for any specific product. Repair costs, lifespans, and safety needs vary, so check the manufacturer’s instructions and use a professional when in doubt.</p>
+</div></section>
+
+<section id="trends"><div class="wrap article">
+  <h2>What’s trending in tools and gadgets this December</h2>
+  <p>Updated December 9, 2026. December is gift-guide season, so the products that keep showing up across guides are a decent snapshot of what’s popular right now. I read through this month’s roundups from Bob Vila, This Old House, Extreme How-To, Tools In Action, Electronic Design, and a local TV segment on smart gadgets. Here are the patterns, and my take on each.</p>
+
+  <h3>Cordless drills and combo kits</h3>
+  <p>This Old House’s 2026 gift guide leads with cordless drills, multi-tools, and saw kits, and Bob Vila’s guide features a cordless drill combo kit. <strong>My take:</strong> a kit is a good deal if you’ll use several tools on the same battery. If all you need is a drill, a combo kit can mean paying for tools you never touch.</p>
+
+  <h3>Multi-tools, flashlights, and pocket gear</h3>
+  <p>Electronic Design’s 2026 geek gift picks include pro-grade flashlights and multi-tools, and Bob Vila’s guide lists a high-output flashlight, a pocket knife, and socket sets. <strong>My take:</strong> a good flashlight and a multi-tool are cheap upgrades that you’ll use constantly. Check the battery type and whether it recharges.</p>
+
+  <h3>Tool bags and storage</h3>
+  <p>This Old House highlights a tool bag with an internal metal frame that keeps its shape even when it’s nearly empty, and Bob Vila features a rolling tool box. <strong>My take:</strong> organization is an underrated upgrade. Being able to find the right tool quickly saves more time than a new gadget.</p>
+
+  <h3>Laser levels</h3>
+  <p>A self-leveling laser level shows up in Bob Vila’s tool-lover guide. <strong>My take:</strong> nice for hanging a row of shelves or tiling, but a simple torpedo level covers most beginner jobs, as I said in the starter toolkit guide.</p>
+
+  <h3>Smart-home gadgets</h3>
+  <p>A December 8 local TV segment on smart gadgets for holiday gifts featured products from companies including LG, Rision, and Microsoft. <strong>My take:</strong> segments like this are often arranged with the brands involved, so treat them as exposure rather than independent testing.</p>
+
+  <h3>“Of the year” lists</h3>
+  <p>Bob Vila has named 2026 Tools of the Year and 30 Home and DIY Gifts of the Year. These lists are a useful shortlist, since the editors say they spent the year looking at tools, but they’re still one outlet’s picks.</p>
+
+  <h3>How to tell whether a trend is worth buying</h3>
+  <ul class="rules">
+    <li><strong>Check who benefits.</strong> Gift guides often include affiliate links or sponsored products, as this site does. A product being listed isn’t proof that it’s good.</li>
+    <li><strong>Look for long-term reviews.</strong> New products often look great in the first week. Reviews after six months or a year show what breaks.</li>
+    <li><strong>Think about battery platforms.</strong> A cheap tool on a battery system you don’t own can cost more in the long run.</li>
+    <li><strong>Watch prices.</strong> Holiday prices change daily. If it’s not a gift, a post-holiday sale may be cheaper.</li>
+    <li><strong>Read the return policy</strong> before you buy anything new.</li>
+  </ul>
+
+  <p class="notice"><strong>Note:</strong> I haven’t tested the products mentioned in these roundups, and I’m not recommending specific models here. Prices and availability change quickly, so check current listings. I’ll update this guide each month as trends change.</p>
+
+  <h3>Sources</h3>
+  <ul class="rules">
+    <li><a href="https://www.bobvila.com/reviews/best-gifts-for-tool-lovers-2026/" target="_blank" rel="noopener">Bob Vila: What to Give the DIYer Who Already Owns Every Tool</a></li>
+    <li><a href="https://www.bobvila.com/reviews/gift-of-the-year-2026/" target="_blank" rel="noopener">Bob Vila: 30 Home and DIY Products Named Gifts of the Year</a></li>
+    <li><a href="https://www.thisoldhouse.com/shop/reviews/tools-to-gift-this-christmas" target="_blank" rel="noopener">This Old House: Tools to Gift Your Favorite DIYer</a></li>
+    <li><a href="https://www.electronicdesign.com/resources/products-and-solutions/article/55423896/electronic-design-lees-geek-holiday-gift-picks-for-2026" target="_blank" rel="noopener">Electronic Design: Lee’s Geek Holiday Gift Picks for 2026</a></li>
+    <li><a href="https://okcfox.com/features/living-oklahoma/smart-gadget-gift-guide-aims-to-ease-holiday-shopping-stress-for-every-budget" target="_blank" rel="noopener">OKC Fox: Smart gadget gift guide</a></li>
+  </ul>
+</div></section>
+
+<section id="bits"><div class="wrap article">
+  <h2>Drill bits and driver bits: which one to use</h2>
+  <p>A drill is only as good as the bit in it. Using the wrong bit is the most common reason a hole comes out ragged, a screw strips, or a drill bit burns out. Here is how to choose, starting with the basics.</p>
+
+  <h3>Drill bits (for making holes)</h3>
+  <ul class="rules">
+    <li><strong>Twist bits:</strong> the all-rounder for wood, plastic, and thin metal. A set covering small to medium sizes handles most household jobs. High-speed steel is the usual choice, and coated versions tend to last longer on metal.</li>
+    <li><strong>Brad-point bits:</strong> have a sharp center tip that keeps the bit from wandering. Best for clean holes in wood, like for furniture and shelves.</li>
+    <li><strong>Spade bits:</strong> flat, wide bits for large, rough holes in wood, such as running a cable through a stud. They tear the wood, so they’re not for visible work.</li>
+    <li><strong>Masonry bits:</strong> have a carbide tip for brick, block, and concrete. For concrete, a hammer drill setting makes a big difference.</li>
+    <li><strong>Forstner bits:</strong> make flat-bottomed, clean-edged holes, used for hinges and cabinet work. Useful later, not at first.</li>
+  </ul>
+
+  <h3>Driver bits (for turning screws)</h3>
+  <ul class="rules">
+    <li><strong>Phillips (PH2):</strong> the most common size for household screws. Get several, because they wear out.</li>
+    <li><strong>Flathead (slotted):</strong> for older fixtures and some outlet covers.</li>
+    <li><strong>Torx (star):</strong> common on decking screws and many modern products. They grip better and strip less than Phillips.</li>
+    <li><strong>Square (Robertson) and hex:</strong> common in some regions and on furniture and bikes.</li>
+  </ul>
+  <p>Use a bit that fits the screw head snugly. A loose fit is what causes “cam-out,” where the bit slips and chews up the head. Press firmly and keep the drill straight.</p>
+
+  <h3>A few habits that save screws and bits</h3>
+  <ul class="rules">
+    <li><strong>Drill a pilot hole</strong> before driving a screw into hardwood or near an edge, to prevent splitting. As a rule of thumb, the bit should be about the size of the screw’s core, not its threads. Check the screw packaging for guidance.</li>
+    <li><strong>Set the clutch</strong> low and increase it until the screw sits flush without sinking in.</li>
+    <li><strong>Match the bit to the tool.</strong> Impact drivers need impact-rated bits, which are built to take the sudden torque. Standard bits can snap.</li>
+    <li><strong>Back out of deep holes</strong> to clear debris, and let metal-drilling bits cool so they don’t dull.</li>
+    <li><strong>Hanging something on a wall?</strong> Drywall usually needs a wall anchor, and brick or concrete needs a masonry bit and a matching anchor. Check the weight rating on the package.</li>
+    <li><strong>Wear safety glasses</strong> and clamp small pieces down instead of holding them with your hand.</li>
+  </ul>
+
+  <h3>What to buy first</h3>
+  <p>A basic twist bit set, a few masonry bits if you live in a place with brick or concrete walls, and a driver bit set that includes Phillips, flathead, and Torx in several sizes, with a magnetic holder. Add brad-point and spade bits when you start woodworking. A single case that holds everything keeps the bits from getting lost.</p>
+
+  <p class="notice"><strong>Note:</strong> This is general guidance, not a review of specific products. Sizes and ratings differ by manufacturer, so follow the instructions that come with your drill, bits, and screws.</p>
+</div></section>
+
+<section id="picks"><div class="wrap">
+  <h2>How I pick what to recommend</h2>
+  <ul class="rules">
+    <li>I only recommend products I would use myself.</li>
+    <li>I say what a product does well and where it falls short.</li>
+    <li>I won’t push something just because it pays a higher commission.</li>
+    <li>I update posts when prices, models or my opinion change.</li>
+  </ul>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2>About</h2>
+  <p style="max-width:62ch">I’m just getting started. I follow trends, build and fix things, and enjoy telling people about products worth their money. This site is where I’ll share what I learn, one honest guide at a time.</p>
+</div></section>
+
+<section id="disclosure"><div class="wrap">
+  <h2>Affiliate disclosure and privacy</h2>
+  <div class="notice">
+    <p><strong>Disclosure:</strong> Some links on this site are affiliate links. If you buy through them, I may earn a small commission at no extra cost to you. It never changes what I recommend.</p>
+    <p style="margin-bottom:0"><strong>Privacy:</strong> This site does not collect personal information from visitors. If that changes, for example with analytics or a newsletter, this notice will be updated and explain what is collected and why.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© The Fix Bench. Contact: <a href="mailto:6alt401@gmail.com">6alt401@gmail.com</a>. Affiliate links may be present.</div></footer>
+</body>
+</html>
