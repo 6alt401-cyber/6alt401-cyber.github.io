@@ -41,20 +41,32 @@ section h2{font-size:38px}
 ul.rules{padding-left:20px;max-width:62ch}
 ul.rules li{margin-bottom:8px}
 .notice{background:var(--surface);border:1px solid var(--line);padding:18px 20px;max-width:68ch}
+.logo{display:inline-flex;align-items:center;gap:10px}
+.logo-mark{width:42px;height:42px;flex:none}
+.btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent);padding:10px 20px;margin-left:10px}
+.btn.alt:hover{background:var(--accent);color:#fff}
+:root[data-theme="dark"] .btn.alt:hover{color:#1B1208}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.alt:hover{color:#1B1208}}
+.cue{display:flex;flex-direction:column;align-items:center;margin:36px auto 0;width:56px;text-decoration:none}
+.cue svg{width:44px;height:22px;margin-top:-8px;color:var(--accent);opacity:0;animation:cue 1.8s ease-in-out infinite}
+.cue svg:nth-child(2){animation-delay:.25s}.cue svg:nth-child(3){animation-delay:.5s}
+@keyframes cue{0%{opacity:0;transform:translateY(-6px)}40%{opacity:1}100%{opacity:0;transform:translateY(8px)}}
+@media (prefers-reduced-motion:reduce){.cue svg{animation:none;opacity:.8}.cue svg:nth-child(2){opacity:.55}.cue svg:nth-child(3){opacity:.3}}
 footer{padding:30px 0 40px;border-top:4px solid var(--steel);color:var(--muted);font-size:15px}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <a class="logo" href="#top">The Fix Bench</a>
-  <nav aria-label="Main"><a href="#topics">Topics</a><a href="#storage">Storage</a><a href="#seasonal">Seasonal</a><a href="#picks">How I pick</a><a href="#about">About</a><a href="#disclosure">Disclosure</a></nav>
+  <a class="logo" href="#top"><svg class="logo-mark" viewBox="50 50 900 900" aria-hidden="true" focusable="false"><circle cx="500" cy="500" r="450" fill="#2F5D73" stroke="#C2410C" stroke-width="24"/><g transform="translate(0,40)"><g transform="translate(500,360) scale(0.8)"><g transform="rotate(-45)"><rect x="-24" y="-200" width="48" height="430" rx="12" fill="#F2F4F5"/><rect x="-105" y="-260" width="210" height="85" rx="12" fill="#C2410C"/></g><g transform="rotate(45)"><rect x="-24" y="-200" width="48" height="430" rx="12" fill="#F2F4F5"/><circle cx="0" cy="-240" r="78" fill="#F2F4F5"/><rect x="-30" y="-340" width="60" height="90" fill="#2F5D73"/></g></g><rect x="270" y="610" width="460" height="38" rx="7" fill="#F2F4F5"/><rect x="305" y="648" width="32" height="130" fill="#F2F4F5"/><rect x="663" y="648" width="32" height="130" fill="#F2F4F5"/><rect x="337" y="700" width="326" height="18" fill="#F2F4F5"/></g></svg><span>The Fix Bench</span></a>
+  <nav aria-label="Main"><a href="#topics">Topics</a><a href="#gear">Gear</a><a href="#storage">Storage</a><a href="#seasonal">Seasonal</a><a href="#picks">How I pick</a><a href="#about">About</a><a href="#disclosure">Disclosure</a></nav>
 </div></header>
 
 <main id="top">
 <div class="wrap hero">
   <h1>Gear that earns its spot on the bench.</h1>
   <p>Honest write-ups on tools, repairs, builds and the gadgets everyone’s talking about, from someone who likes to take things apart and put them back together.</p>
-  <a class="btn" href="#topics">See what I cover</a>
+  <a class="btn" href="#topics">See what I cover</a> <a class="btn alt" href="#gear">Shop the gear links</a>
+  <a class="cue" href="#topics" aria-label="Scroll down to see what I cover"><svg viewBox="0 0 44 22" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4l17 14L39 4"/></svg><svg viewBox="0 0 44 22" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4l17 14L39 4"/></svg><svg viewBox="0 0 44 22" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4l17 14L39 4"/></svg></a>
 </div>
 
 <section id="topics"><div class="wrap">
@@ -238,7 +250,7 @@ footer{padding:30px 0 40px;border-top:4px solid var(--steel);color:var(--muted);
   <h2>Shelving and storage for your gear</h2>
   <p style="max-width:62ch">Good tools are hard to use when you cannot find them. This is where I will cover shelving, racks and organizers for the garage, workshop and closet.</p>
   <div class="grid">
-    <div class="card soon"><h3>Garage and workshop shelving</h3><p>Heavy-duty shelves and racks for tools, bins and supplies, and how to pick the right load rating.</p><p><a href="https://www.kqzyfj.com/click-101955375-17216880" target="_blank" rel="sponsored noopener">Wire shelving at The Shelving Store</a> (affiliate link)</p><span>Guide coming soon</span></div>
+    <div class="card soon"><h3>Garage and workshop shelving</h3><p>Heavy-duty shelves and racks for tools, bins and supplies, and how to pick the right load rating.</p><p><a href="https://www.tkqlhce.com/click-101955375-14319573" target="_blank" rel="sponsored noopener">Shelving at The Shelving Store</a> (affiliate link)</p><span>Guide coming soon</span></div>
   </div>
   <p class="notice" style="margin-top:20px">I earn a commission if you buy through the shelving link. I haven’t tested these products myself yet.</p>
 </div></section>
@@ -254,11 +266,88 @@ footer{padding:30px 0 40px;border-top:4px solid var(--steel);color:var(--muted);
 <section id="gear"><div class="wrap">
   <h2>Gear links</h2>
   <p style="max-width:62ch">Product links so you can check current prices. I haven’t tested these myself yet, and I’ll update this section when that changes.</p>
-  <p><a href="https://link.amazon/B0idu14BE" target="_blank" rel="sponsored noopener">Veitorld organizer and charging station on Amazon</a> (affiliate link)</p>
-  <p><a href="https://www.amazon.com/dp/B0H8F284TX?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Veitorld cordless tool organizer and charging station, heavy-duty, on Amazon</a> (affiliate link)</p>
-  <p><a href="https://link.amazon/B0gaRWtwP" target="_blank" rel="sponsored noopener">Craftsman cordless drill/driver on Amazon</a> (affiliate link)</p>
-  <p><a href="https://link.amazon/A0b0xfXgE" target="_blank" rel="sponsored noopener">BLACK+DECKER 20V MAX 4-tool cordless combo kit with 2 batteries and charger on Amazon</a> (affiliate link)</p>
-  <p><a href="https://link.amazon/B04Z4Z1YX" target="_blank" rel="sponsored noopener">Hammer set with magnetic wristband, ball peen and double-faced hammers on Amazon</a> (affiliate link)</p>
+  <h3 style="margin:26px 0 8px">Power tools</h3>
+  <ul style="padding-left:1.2em;margin:0">
+    <li style="margin:6px 0"><a href="https://link.amazon/A0b0xfXgE" target="_blank" rel="sponsored noopener">BLACK+DECKER 20V MAX 4-tool cordless combo kit with 2 batteries and charger on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://link.amazon/B0gaRWtwP" target="_blank" rel="sponsored noopener">Craftsman cordless drill/driver on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0B3LVT3CD?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Seesii cordless handheld chainsaw with batteries on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B01BD81BLO?tag=thefixbench-20" target="_blank" rel="sponsored noopener">15-amp circular saw (model 5280-01) on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B07CZWBYBK?tag=thefixbench-20" target="_blank" rel="sponsored noopener">AOBEN cordless electric ratchet on Amazon</a> (affiliate link)</li>
+  </ul>
+  <h3 style="margin:26px 0 8px">Saws, clamps and wood</h3>
+  <ul style="padding-left:1.2em;margin:0">
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B093FFK927?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Fine-cut soft-grip hand saw on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0B8285C5P?tag=thefixbench-20" target="_blank" rel="sponsored noopener">HORUSDY 8-piece woodworking clamps, 12-inch on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B09YTBBVF4?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Barrington Hardwoods walnut boards, domestic variety on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0G2MS9V3S?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Reclaimed unfinished weathered wood planks on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0CD726GLY?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Unfinished wood boards for projects, painting and engraving on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0BLZLDXJ4?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Solid mahogany hardwood craft boards on Amazon</a> (affiliate link)</li>
+  </ul>
+  <h3 style="margin:26px 0 8px">Hammers and mallets</h3>
+  <ul style="padding-left:1.2em;margin:0">
+    <li style="margin:6px 0"><a href="https://link.amazon/B04Z4Z1YX" target="_blank" rel="sponsored noopener">Hammer set with magnetic wristband, ball peen and double-faced hammers on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B089S932DZ?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Spec Ops shock-absorbing nailing hammer on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B08KTVPRJH?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Amazon Basics 8-ounce hammer on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0DBPZR9QG?tag=thefixbench-20" target="_blank" rel="sponsored noopener">ValueMax fiberglass double-faced mallet on Amazon</a> (affiliate link)</li>
+  </ul>
+  <h3 style="margin:26px 0 8px">Ratchets and sockets</h3>
+  <ul style="padding-left:1.2em;margin:0">
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B08YRLZCPJ?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Egofine drive ratchet with extension on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B07RBV3LZT?tag=thefixbench-20" target="_blank" rel="sponsored noopener">WORKPRO 39-piece compact socket set with reversible ratchet on Amazon</a> (affiliate link)</li>
+  </ul>
+  <h3 style="margin:26px 0 8px">Screwdrivers</h3>
+  <ul style="padding-left:1.2em;margin:0">
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0B39PHCVZ?tag=thefixbench-20" target="_blank" rel="sponsored noopener">CRAFTSMAN 8-piece bi-material screwdriver set on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B07V3TF3NG?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Amazon Basics screwdriver kit for light-duty and electronics on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B09XV7P17T?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Adjustable multitool screwdriver with security bits on Amazon</a> (affiliate link)</li>
+  </ul>
+  <h3 style="margin:26px 0 8px">Pliers and cutters</h3>
+  <ul style="padding-left:1.2em;margin:0">
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0C3LR6PB7?tag=thefixbench-20" target="_blank" rel="sponsored noopener">WORKPRO 10-inch curved locking pliers on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B08F76HDFQ?tag=thefixbench-20" target="_blank" rel="sponsored noopener">WORKPRO diagonal gripping and crimping pliers on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B08F7F5C8N?tag=thefixbench-20" target="_blank" rel="sponsored noopener">WORKPRO needle-nose pliers (W031269) on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0B8SKQB9Z?tag=thefixbench-20" target="_blank" rel="sponsored noopener">WORKPRO diagonal cutting pliers on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B08ZCHYGN7?tag=thefixbench-20" target="_blank" rel="sponsored noopener">BOOSDEN diagonal wire cutters on Amazon</a> (affiliate link)</li>
+  </ul>
+  <h3 style="margin:26px 0 8px">Screws and anchors</h3>
+  <ul style="padding-left:1.2em;margin:0">
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0BHNK23GJ?tag=thefixbench-20" target="_blank" rel="sponsored noopener">KURUI drywall screw assortment on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0DBLMRH51?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Wensilon concrete anchors for masonry on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0DB1DDK4N?tag=thefixbench-20" target="_blank" rel="sponsored noopener">FIXLINK Phillips screw assortment on Amazon</a> (affiliate link)</li>
+  </ul>
+  <h3 style="margin:26px 0 8px">Concrete finishing brushes</h3>
+  <ul style="padding-left:1.2em;margin:0">
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B008AU4P1M?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Marshalltown polypropylene finish brush (YP985M) on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0D7P48BM4?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Nichiyo concrete texturing brush on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B00359FFUS?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Marshalltown horsehair finish brush set (6517) on Amazon</a> (affiliate link)</li>
+  </ul>
+  <h3 style="margin:26px 0 8px">Wire and ties</h3>
+  <ul style="padding-left:1.2em;margin:0">
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0F2FHGW77?tag=thefixbench-20" target="_blank" rel="sponsored noopener">XINGO premium self-locking ties, high tensile strength on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0GSVS32QN?tag=thefixbench-20" target="_blank" rel="sponsored noopener">MOOKEERF THHN copper wire, 25 ft on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0GXF81BHQ?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Stranded wire for automotive and generator use on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0D7BS1PD7?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Electrical wire (see listing for gauge and length) on Amazon</a> (affiliate link)</li>
+  </ul>
+  <h3 style="margin:26px 0 8px">Utility knives</h3>
+  <ul style="padding-left:1.2em;margin:0">
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B081GGRYQ3?tag=thefixbench-20" target="_blank" rel="sponsored noopener">REXBETI retractable utility knife on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B09SYNNY38?tag=thefixbench-20" target="_blank" rel="sponsored noopener">WORKPRO folding utility knife with quick-change blades on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B097SXK3FG?tag=thefixbench-20" target="_blank" rel="sponsored noopener">WORKPRO heavy-duty retractable box cutter on Amazon</a> (affiliate link)</li>
+  </ul>
+  <h3 style="margin:26px 0 8px">Steel bars and stock</h3>
+  <ul style="padding-left:1.2em;margin:0">
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0FBS2CSY6?tag=thefixbench-20" target="_blank" rel="sponsored noopener">WENHUALI square steel key stock on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0DMVMDHTV?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Lyrlidr stainless steel bars on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0DDBRS5GY?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Blulu steel bars for construction and reinforcement on Amazon</a> (affiliate link)</li>
+  </ul>
+  <h3 style="margin:26px 0 8px">Tool bags and organizers</h3>
+  <ul style="padding-left:1.2em;margin:0">
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0D2RH3NHK?tag=thefixbench-20" target="_blank" rel="sponsored noopener">UUP 16-pocket portable tool organizer on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B09CD7YSR2?tag=thefixbench-20" target="_blank" rel="sponsored noopener">TICONN water-resistant adjustable tool bag on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B017SODKZ2?tag=thefixbench-20" target="_blank" rel="sponsored noopener">WORKPRO waterproof multi-pocket tool bag on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://link.amazon/B0idu14BE" target="_blank" rel="sponsored noopener">Veitorld organizer and charging station on Amazon</a> (affiliate link)</li>
+    <li style="margin:6px 0"><a href="https://www.amazon.com/dp/B0H8F284TX?tag=thefixbench-20" target="_blank" rel="sponsored noopener">Veitorld cordless tool organizer and charging station, heavy-duty on Amazon</a> (affiliate link)</li>
+  </ul>
   <p class="notice">As an Amazon Associate I earn from qualifying purchases.</p>
 </div></section>
 
